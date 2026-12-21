@@ -1,16 +1,19 @@
-Sample Execution and Output (as provided in the lab manual)
+Verified execution output captured by running dns_server.py and dns_client.py locally.
 
-Server window (sample):
+Test query: localhost
+Result: Successful. The local resolver returned 127.0.0.1 twice in this environment.
+
+DNS Server terminal:
 DNS Server is running...
 Waiting for client connection...
-Connected to: ('127.0.0.1', 54321)
-Received domain: www.google.com
-Response sent: IP Address(es): <resolved IPv4 address>
+Connected to: ('127.0.0.1', 34158)
+Received domain: localhost
+Response sent: IP Address(es): 127.0.0.1, 127.0.0.1
 
-Client window (sample):
-Enter domain name: www.google.com
+DNS Client terminal:
+Enter domain name: localhost
 
 DNS Resolution Result:
-IP Address(es): <resolved IPv4 address>
+IP Address(es): 127.0.0.1, 127.0.0.1
 
-Note: The actual IP address can differ depending on DNS responses, location and time. The manual uses a placeholder rather than a fixed address.
+Exit status: 0
