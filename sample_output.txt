@@ -1,12 +1,11 @@
-Verified execution output captured by running dns_server.py and dns_client.py locally.
+Execution output captured after replacing the program files with the lab manual code.
 
 Test query: localhost
-Result: Successful. The local resolver returned 127.0.0.1 twice in this environment.
 
 DNS Server terminal:
 DNS Server is running...
 Waiting for client connection...
-Connected to: ('127.0.0.1', 34158)
+Connected to: ('127.0.0.1', 54036)
 Received domain: localhost
 Response sent: IP Address(es): 127.0.0.1, 127.0.0.1
 
