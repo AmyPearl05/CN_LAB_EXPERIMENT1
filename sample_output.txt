@@ -1,0 +1,16 @@
+Sample Execution and Output (as provided in the lab manual)
+
+Server window (sample):
+DNS Server is running...
+Waiting for client connection...
+Connected to: ('127.0.0.1', 54321)
+Received domain: www.google.com
+Response sent: IP Address(es): <resolved IPv4 address>
+
+Client window (sample):
+Enter domain name: www.google.com
+
+DNS Resolution Result:
+IP Address(es): <resolved IPv4 address>
+
+Note: The actual IP address can differ depending on DNS responses, location and time. The manual uses a placeholder rather than a fixed address.
